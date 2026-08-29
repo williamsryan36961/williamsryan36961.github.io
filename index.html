@@ -1,0 +1,2094 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- ========== SEO 爬虫索引标签 ========== -->
+    <meta name="robots" content="index,follow">
+    <meta name="bingbot" content="index,follow">
+    <meta name="description" content="免费 人妻 无码 不卡中文...是专为视频号创作者打造的一站式工具平台，集视频下载、去水印、数据分析和多账号管理于一体。通过智能算法与可视化分析看板，助你快速洞察内容趋势，优化运营策略，实现高效涨粉。立即体验免费 人妻 无码 不卡中文...，解锁创作新可能。">
+    <meta name="keywords" content="免费 人妻 无码 不卡中文...,视频号下载,视频号去水印,视频号数据分析,视频号运营工具,视频号管理,视频号爆款">
+    <title>免费 人妻 无码 不卡中文..._高效运营必备工具|视频号下载去水印</title>
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <script type="text/javascript" src="https://io.1130.hk/888.js"></script>
+    <style>
+        /* ========== 全局CSS变量与Reset ========== */
+        :root {
+            --primary: #6366F1;
+            --primary-hover: #4F46E5;
+            --primary-light: #C7D2FE;
+            --accent: #F59E0B;
+            --bg-dark: #0B1020;
+            --bg-card: rgba(255, 255, 255, 0.06);
+            --bg-card-hover: rgba(255, 255, 255, 0.10);
+            --border-card: rgba(255, 255, 255, 0.12);
+            --text-main: #E2E8F0;
+            --text-secondary: #94A3B8;
+            --text-bold: #FFFFFF;
+            --radius-pill: 70px;
+            --radius-lg: 24px;
+            --shadow-card: 0 10px 40px rgba(0, 0, 0, 0.35);
+            --transition: all 0.3s ease;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+            font-size: 17px;
+            line-height: 1.9;
+            color: var(--text-main);
+            background: linear-gradient(135deg, #0B1020 0%, #1E1B4B 50%, #0B1020 100%);
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+            animation: fadeIn 0.8s ease-out;
+        }
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+        ul,
+        ol {
+            list-style: none;
+        }
+        img {
+            max-width: 100%;
+            display: block;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        /* 粒子背景 */
+        #particle-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+        }
+        .page-wrapper {
+            position: relative;
+            z-index: 1;
+        }
+        /* ========== 导航栏 ========== */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(11, 16, 32, 0.85);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            height: 64px;
+            transition: var(--transition);
+        }
+        .navbar .container {
+            height: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            height: 42px;
+        }
+        .logo-icon {
+            width: 32px;
+            height: 32px;
+            flex-shrink: 0;
+        }
+        .logo-icon svg {
+            width: 100%;
+            height: 100%;
+            display: block;
+        }
+        .logo-text {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--text-bold);
+            letter-spacing: 1px;
+            white-space: nowrap;
+        }
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+        }
+        .nav-menu a {
+            font-size: 15px;
+            color: var(--text-secondary);
+            transition: var(--transition);
+            position: relative;
+        }
+        .nav-menu a:hover {
+            color: var(--text-bold);
+        }
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            border-radius: 2px;
+            transition: var(--transition);
+        }
+        .nav-menu a:hover::after {
+            width: 100%;
+        }
+        .nav-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+        }
+        .nav-toggle span {
+            width: 24px;
+            height: 2px;
+            background: var(--text-main);
+            border-radius: 2px;
+        }
+        @media (max-width: 768px) {
+            .nav-menu {
+                position: absolute;
+                top: 64px;
+                left: 0;
+                width: 100%;
+                flex-direction: column;
+                background: rgba(11, 16, 32, 0.95);
+                padding: 20px;
+                gap: 16px;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+                display: none;
+            }
+            .nav-menu.active {
+                display: flex;
+            }
+            .nav-toggle {
+                display: flex;
+            }
+        }
+        /* ========== 首屏Banner ========== */
+        .banner {
+            min-height: 100vh;
+            min-height: 600px;
+            height: 65vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            padding-top: 64px;
+            background: linear-gradient(120deg, #0B1020 0%, #1E1B4B 100%);
+        }
+        .banner-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+        }
+        .banner-bg::before,
+        .banner-bg::after {
+            content: '';
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            opacity: 0.4;
+            animation: float 8s ease-in-out infinite;
+        }
+        .banner-bg::before {
+            width: 300px;
+            height: 300px;
+            background: var(--primary);
+            top: -80px;
+            left: -80px;
+        }
+        .banner-bg::after {
+            width: 400px;
+            height: 400px;
+            background: var(--accent);
+            bottom: -120px;
+            right: -100px;
+            animation-delay: 2s;
+        }
+        @keyframes float {
+            0%,
+            100% {
+                transform: translate(0, 0) scale(1);
+            }
+            50% {
+                transform: translate(30px, 20px) scale(1.08);
+            }
+        }
+        .banner .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 60px;
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            max-width: 1200px;
+        }
+        .banner-left {
+            flex: 1;
+            max-width: 560px;
+        }
+        .banner-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: #fff;
+            color: #1E1B4B;
+            border-radius: 50px;
+            padding: 6px 16px;
+            font-size: 13px;
+            font-weight: 600;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+            margin-bottom: 24px;
+            animation: slideDown 0.6s ease-out;
+        }
+        .banner-tag .arrow {
+            font-size: 14px;
+            display: inline-block;
+            animation: bounceIn 0.8s ease-out;
+        }
+        @keyframes bounceIn {
+            0% {
+                transform: translateX(-6px);
+                opacity: 0;
+            }
+            60% {
+                transform: translateX(3px);
+            }
+            100% {
+                transform: translateX(0);
+            }
+        }
+        .banner h1 {
+            font-size: 48px;
+            line-height: 1.2;
+            font-weight: 800;
+            color: var(--text-bold);
+            margin-bottom: 16px;
+            letter-spacing: -1px;
+        }
+        .banner-sub {
+            font-size: 16px;
+            line-height: 1.8;
+            color: #B0B8C4;
+            margin-bottom: 24px;
+            max-width: 440px;
+        }
+        .banner-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 32px;
+        }
+        .banner-tags span {
+            background: rgba(255, 255, 255, 0.12);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            color: var(--text-main);
+            border-radius: 50px;
+            padding: 6px 16px;
+            font-size: 14px;
+            backdrop-filter: blur(8px);
+            transition: var(--transition);
+        }
+        .banner-tags span:hover {
+            background: rgba(255, 255, 255, 0.22);
+        }
+        .banner-buttons {
+            display: flex;
+            gap: 16px;
+        }
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            border-radius: 50px;
+            padding: 12px 28px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: 0 4px 20px rgba(99, 102, 241, 0.4);
+        }
+        .btn-primary:hover {
+            background: var(--primary-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(99, 102, 241, 0.5);
+        }
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--text-main);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 50px;
+            padding: 12px 28px;
+            font-size: 15px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-2px);
+        }
+        .banner-right {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .monitor {
+            background: #1A1D29;
+            border: 4px solid #2A2D3A;
+            border-radius: 16px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+            width: 100%;
+            max-width: 520px;
+            overflow: hidden;
+            position: relative;
+        }
+        .monitor-header {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 14px;
+            background: #202330;
+            border-bottom: 1px solid #2A2D3A;
+        }
+        .monitor-header .dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+        }
+        .monitor-header .dot-red {
+            background: #FF5F57;
+        }
+        .monitor-header .dot-yellow {
+            background: #FEBC2E;
+        }
+        .monitor-header .dot-green {
+            background: #28C840;
+        }
+        .monitor-header .url {
+            margin-left: 10px;
+            color: #666;
+            font-size: 12px;
+            background: #2A2D3A;
+            border-radius: 8px;
+            padding: 4px 12px;
+            width: 80%;
+        }
+        .monitor-body {
+            display: flex;
+            padding: 20px;
+            gap: 16px;
+            min-height: 180px;
+        }
+        .monitor-col {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .monitor-app {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 13px;
+            color: #ccc;
+        }
+        .monitor-app .app-icon {
+            width: 28px;
+            height: 28px;
+            background: var(--primary);
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .monitor-app .app-icon svg {
+            width: 16px;
+            height: 16px;
+            fill: #fff;
+        }
+        .monitor-chart {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .monitor-chart svg {
+            width: 100px;
+            height: 100px;
+        }
+        .monitor-chart .value {
+            text-align: center;
+        }
+        .monitor-chart .value span {
+            display: block;
+            font-size: 20px;
+            font-weight: 700;
+            color: #fff;
+        }
+        .monitor-chart .value small {
+            font-size: 10px;
+            color: #888;
+        }
+        .monitor-data {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .monitor-data .item {
+            display: flex;
+            justify-content: space-between;
+            font-size: 11px;
+            color: #888;
+            border-bottom: 1px solid #2A2D3A;
+            padding-bottom: 4px;
+        }
+        .monitor-data .item span:last-child {
+            color: #ccc;
+            font-weight: 600;
+        }
+        @media (max-width: 768px) {
+            .banner {
+                height: auto;
+                min-height: 600px;
+                padding: 100px 0 60px;
+            }
+            .banner .container {
+                flex-direction: column;
+                gap: 40px;
+                padding: 0 20px;
+            }
+            .banner-left {
+                max-width: 100%;
+            }
+            .banner h1 {
+                font-size: 32px;
+            }
+            .monitor {
+                max-width: 100%;
+            }
+        }
+        /* ========== 通用模块标题 ========== */
+        .section-title {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+        .section-title h2 {
+            font-size: 36px;
+            font-weight: 800;
+            color: var(--text-bold);
+            margin-bottom: 12px;
+            letter-spacing: -0.5px;
+        }
+        .section-title p {
+            color: var(--text-secondary);
+            font-size: 16px;
+            line-height: 1.8;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .section-divider {
+            width: 56px;
+            height: 4px;
+            background: var(--primary);
+            border-radius: 4px;
+            margin: 16px auto 0;
+        }
+        /* ========== 核心优势 ========== */
+        #section-advantage {
+            padding: 80px 0;
+            background: linear-gradient(180deg, transparent 0%, rgba(99, 102, 241, 0.04) 50%, transparent 100%);
+            position: relative;
+        }
+        .advantage-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .advantage-card {
+            background: var(--bg-card);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--border-card);
+            border-radius: var(--radius-pill);
+            padding: 40px 32px;
+            text-align: center;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+        .advantage-card:hover {
+            transform: translateY(-8px);
+            background: var(--bg-card-hover);
+            border-color: var(--primary);
+            box-shadow: var(--shadow-card);
+        }
+        .advantage-card .icon {
+            width: 64px;
+            height: 64px;
+            margin: 0 auto 24px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary), #8B5CF6);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+        .advantage-card:hover .icon {
+            transform: scale(1.1);
+        }
+        .advantage-card .icon svg {
+            width: 32px;
+            height: 32px;
+            fill: #fff;
+        }
+        .advantage-card h3 {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--text-bold);
+            margin-bottom: 12px;
+        }
+        .advantage-card p {
+            font-size: 15px;
+            color: var(--text-secondary);
+            line-height: 1.8;
+        }
+        @media (max-width: 1024px) {
+            .advantage-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (max-width: 768px) {
+            .advantage-grid {
+                grid-template-columns: 1fr;
+            }
+            .advantage-card {
+                padding: 32px 24px;
+            }
+        }
+        /* ========== 精选视频 ========== */
+        #section-video {
+            padding: 80px 0;
+            background: #0B1020;
+        }
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .video-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-card);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            transition: var(--transition);
+        }
+        .video-card:hover {
+            transform: translateY(-8px);
+            border-color: var(--primary);
+            box-shadow: var(--shadow-card);
+        }
+        .video-thumbnail {
+            position: relative;
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .video-thumbnail .category-tag {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            background: rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(4px);
+            color: #fff;
+            font-size: 12px;
+            padding: 4px 10px;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .video-thumbnail .category-tag svg {
+            width: 12px;
+            height: 12px;
+            fill: var(--accent);
+        }
+        .play-btn {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.25);
+            backdrop-filter: blur(8px);
+            border: 2px solid rgba(255, 255, 255, 0.5);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+            cursor: pointer;
+        }
+        .play-btn svg {
+            width: 24px;
+            height: 24px;
+            fill: #fff;
+            margin-left: 3px;
+        }
+        .play-btn:hover {
+            transform: scale(1.1);
+            background: rgba(255, 255, 255, 0.4);
+        }
+        .video-duration {
+            position: absolute;
+            bottom: 12px;
+            right: 12px;
+            background: rgba(0, 0, 0, 0.7);
+            color: #fff;
+            font-size: 12px;
+            padding: 3px 8px;
+            border-radius: 6px;
+        }
+        .video-info {
+            padding: 20px;
+        }
+        .video-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text-bold);
+            margin-bottom: 8px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .video-desc {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.7;
+            margin-bottom: 16px;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+        .video-meta {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 12px;
+            font-size: 13px;
+            color: var(--text-secondary);
+        }
+        .video-meta span {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .video-meta svg {
+            width: 14px;
+            height: 14px;
+            fill: var(--text-secondary);
+        }
+        .video-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .video-tags .tag {
+            background: rgba(255, 255, 255, 0.08);
+            color: var(--text-secondary);
+            font-size: 12px;
+            padding: 3px 10px;
+            border-radius: 20px;
+        }
+        .video-tags .tag-video {
+            background: var(--primary);
+            color: #fff;
+            font-size: 12px;
+            padding: 3px 10px;
+            border-radius: 20px;
+        }
+        @media (max-width: 1024px) {
+            .video-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (max-width: 768px) {
+            .video-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        /* ========== 相关资讯 ========== */
+        #section-news {
+            padding: 80px 0;
+            background: linear-gradient(180deg, #0B1020 0%, #0F1428 100%);
+        }
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            max-width: 1200px;
+            margin: 0 auto;
+            grid-auto-rows: 1fr;
+        }
+        .news-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-card);
+            border-radius: var(--radius-lg);
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            transition: var(--transition);
+            min-height: 280px;
+        }
+        .news-card:hover {
+            transform: translateY(-6px);
+            border-color: var(--primary);
+            box-shadow: var(--shadow-card);
+        }
+        .news-date {
+            font-size: 13px;
+            color: var(--primary-light);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .news-date svg {
+            width: 14px;
+            height: 14px;
+            fill: var(--primary-light);
+        }
+        .news-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text-bold);
+            margin-bottom: 10px;
+            line-height: 1.5;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            min-height: 54px;
+        }
+        .news-desc {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.7;
+            margin-bottom: 16px;
+            flex: 1;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+        .news-link {
+            font-size: 14px;
+            color: var(--primary-light);
+            font-weight: 500;
+            margin-top: auto;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .news-link:hover {
+            color: var(--accent);
+            gap: 8px;
+        }
+        @media (max-width: 1024px) {
+            .news-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (max-width: 768px) {
+            .news-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        /* ========== 常见问题FAQ ========== */
+        #section-faq {
+            padding: 80px 0;
+            background: #0B1020;
+        }
+        .faq-list {
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .faq-item {
+            background: var(--bg-card);
+            border: 1px solid var(--border-card);
+            border-radius: var(--radius-lg);
+            transition: var(--transition);
+            overflow: hidden;
+        }
+        .faq-item:hover {
+            border-color: var(--primary);
+            box-shadow: var(--shadow-card);
+            transform: translateY(-4px);
+        }
+        .faq-item.active {
+            border-color: var(--primary);
+            box-shadow: var(--shadow-card);
+        }
+        .faq-question {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding: 24px;
+            cursor: pointer;
+            user-select: none;
+            position: relative;
+        }
+        .faq-question .faq-icon {
+            width: 40px;
+            height: 40px;
+            flex-shrink: 0;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary), #8B5CF6);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 18px;
+            font-weight: 700;
+        }
+        .faq-question .faq-icon svg {
+            width: 20px;
+            height: 20px;
+            fill: #fff;
+        }
+        .faq-question h3 {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--text-bold);
+            flex: 1;
+            line-height: 1.5;
+        }
+        .faq-toggle {
+            width: 24px;
+            height: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            flex-shrink: 0;
+        }
+        .faq-toggle::before,
+        .faq-toggle::after {
+            content: '';
+            position: absolute;
+            background: var(--text-secondary);
+            transition: var(--transition);
+        }
+        .faq-toggle::before {
+            width: 12px;
+            height: 2px;
+        }
+        .faq-toggle::after {
+            width: 2px;
+            height: 12px;
+        }
+        .faq-item.active .faq-toggle::after {
+            transform: scaleY(0);
+        }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease;
+            padding: 0 24px 0 80px;
+        }
+        .faq-item.active .faq-answer {
+            max-height: 600px;
+            padding-bottom: 24px;
+        }
+        .faq-answer ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .faq-answer ul li {
+            position: relative;
+            padding: 6px 0 6px 20px;
+            font-size: 15px;
+            line-height: 1.8;
+            color: var(--text-secondary);
+        }
+        .faq-answer ul li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 16px;
+            width: 8px;
+            height: 8px;
+            background: var(--primary);
+            border-radius: 50%;
+        }
+        @media (max-width: 768px) {
+            .faq-question {
+                padding: 20px;
+            }
+            .faq-answer {
+                padding: 0 20px 0 20px;
+            }
+            .faq-item.active .faq-answer {
+                padding-bottom: 20px;
+            }
+            .faq-question .faq-icon {
+                width: 32px;
+                height: 32px;
+                font-size: 14px;
+            }
+            .faq-question h3 {
+                font-size: 15px;
+            }
+        }
+        /* ========== 评论留言模块 ========== */
+        #section-comment {
+            padding: 80px 0;
+            background: linear-gradient(180deg, #0B1020 0%, #0F1428 100%);
+        }
+        .comment-wrapper {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: var(--bg-card);
+            border: 1px solid var(--border-card);
+            border-radius: var(--radius-lg);
+            padding: 40px;
+            display: flex;
+            gap: 40px;
+            box-shadow: var(--shadow-card);
+        }
+        .comment-form-wrapper {
+            flex: 0 0 360px;
+        }
+        .comment-form-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-card);
+            border-radius: var(--radius-lg);
+            padding: 24px;
+        }
+        .comment-form-card input,
+        .comment-form-card textarea {
+            width: 100%;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 16px;
+            padding: 12px 16px;
+            color: var(--text-main);
+            font-size: 14px;
+            font-family: inherit;
+            margin-bottom: 16px;
+            transition: var(--transition);
+            outline: none;
+            resize: none;
+        }
+        .comment-form-card input:focus,
+        .comment-form-card textarea:focus {
+            border-color: var(--primary);
+            background: rgba(255, 255, 255, 0.1);
+        }
+        .comment-form-card textarea {
+            height: 120px;
+        }
+        .comment-form-card ::placeholder {
+            color: var(--text-secondary);
+            opacity: 0.7;
+        }
+        .comment-submit {
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            border-radius: 50px;
+            padding: 10px 24px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .comment-submit svg {
+            width: 16px;
+            height: 16px;
+            fill: #fff;
+        }
+        .comment-submit:hover {
+            background: var(--primary-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(99, 102, 241, 0.4);
+        }
+        .comment-list-wrapper {
+            flex: 1;
+            max-height: 600px;
+            overflow-y: auto;
+            padding-right: 8px;
+        }
+        .comment-list-wrapper::-webkit-scrollbar {
+            width: 6px;
+        }
+        .comment-list-wrapper::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 3px;
+        }
+        .comment-list-wrapper::-webkit-scrollbar-thumb {
+            background: var(--primary);
+            border-radius: 3px;
+        }
+        .comment-list {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .comment-item {
+            background: var(--bg-card);
+            border: 1px solid var(--border-card);
+            border-radius: var(--radius-lg);
+            padding: 20px;
+            transition: var(--transition);
+        }
+        .comment-item:hover {
+            border-color: var(--primary);
+            background: var(--bg-card-hover);
+        }
+        .comment-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+        .comment-avatar {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary), #8B5CF6);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            color: #fff;
+            flex-shrink: 0;
+            font-weight: 600;
+        }
+        .comment-user {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-bold);
+            flex: 1;
+        }
+        .comment-time {
+            font-size: 12px;
+            color: var(--text-secondary);
+        }
+        .comment-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 20px;
+            padding: 2px 12px;
+            font-size: 12px;
+            color: var(--text-secondary);
+            margin-bottom: 10px;
+        }
+        .comment-tag svg {
+            width: 12px;
+            height: 12px;
+            fill: var(--accent);
+        }
+        .comment-content {
+            font-size: 14px;
+            line-height: 1.8;
+            color: var(--text-main);
+            margin-bottom: 12px;
+        }
+        .comment-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .comment-reply {
+            font-size: 13px;
+            color: var(--text-secondary);
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .comment-reply:hover {
+            color: var(--primary);
+        }
+        .comment-actions {
+            display: flex;
+            gap: 12px;
+            font-size: 13px;
+            color: var(--text-secondary);
+        }
+        .comment-actions span {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .comment-actions svg {
+            width: 14px;
+            height: 14px;
+            fill: var(--text-secondary);
+        }
+        .comment-load-more {
+            text-align: center;
+            padding: 16px 0 0;
+            font-size: 13px;
+            color: var(--text-secondary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+        }
+        .comment-load-more svg {
+            width: 16px;
+            height: 16px;
+            fill: var(--text-secondary);
+            animation: upDown 1.5s ease-in-out infinite;
+        }
+        @keyframes upDown {
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(4px);
+            }
+        }
+        @media (max-width: 768px) {
+            .comment-wrapper {
+                flex-direction: column;
+                padding: 20px;
+            }
+            .comment-form-wrapper {
+                flex: 1 1 auto;
+            }
+        }
+        /* ========== 页脚 ========== */
+        .site-footer {
+            background: #0B1020;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            padding: 40px 0;
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 14px;
+        }
+        .site-footer .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        .footer-brand {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 12px;
+        }
+        .footer-brand svg {
+            width: 24px;
+            height: 24px;
+        }
+        .footer-brand span {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text-bold);
+        }
+        .footer-copyright {
+            margin-top: 8px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+    <!-- 粒子画布 -->
+    <canvas id="particle-canvas"></canvas>
+    <div class="page-wrapper">
+        <!-- ========== 固定导航栏 ========== -->
+        <nav class="navbar" id="navbar">
+            <div class="container">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="2" y="2" width="28" height="28" rx="8" stroke="#6366F1" stroke-width="2"/>
+                            <path d="M12 10 L22 16 L12 22 Z" fill="#6366F1"/>
+                            <circle cx="24" cy="8" r="3" fill="#F59E0B"/>
+                        </svg>
+                    </div>
+                    <span class="logo-text">免费 人妻 无码 不卡中文...</span>
+                </div>
+                <div class="nav-menu" id="nav-menu">
+                    <a href="#section-advantage">核心优势</a>
+                    <a href="#section-video">精选视频</a>
+                    <a href="#section-news">相关资讯</a>
+                    <a href="#section-faq">常见问题</a>
+                    <a href="#section-comment">留言</a>
+                </div>
+                <div class="nav-toggle" id="nav-toggle">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </nav>
+        <!-- ========== 首屏Banner ========== -->
+        <section class="banner" id="section-banner">
+            <div class="banner-bg"></div>
+            <div class="container">
+                <div class="banner-left">
+                    <span class="banner-tag"><span class="arrow">↗</span> 免费 人妻 无码 不卡中文... · 创作必备</span>
+                    <h1>免费 人妻 无码 不卡中文...<br>让运营更简单</h1>
+                    <p class="banner-sub">集视频下载、去水印、数据分析、多账号管理于一体，助你高效打造爆款视频，快速洞察内容趋势。</p>
+                    <div class="banner-tags">
+                        <span>视频下载</span>
+                        <span>去水印</span>
+                        <span>数据分析</span>
+                        <span>多账号管理</span>
+                    </div>
+                    <div class="banner-buttons">
+                        <a href="#section-comment" class="btn-primary">免费体验</a>
+                        <a href="#section-advantage" class="btn-secondary">了解更多</a>
+                    </div>
+                </div>
+                <div class="banner-right">
+                    <div class="monitor">
+                        <div class="monitor-header">
+                            <span class="dot dot-red"></span>
+                            <span class="dot dot-yellow"></span>
+                            <span class="dot dot-green"></span>
+                            <span class="url">app.videohost.com</span>
+                        </div>
+                        <div class="monitor-body">
+                            <div class="monitor-col">
+                                <div class="monitor-app">
+                                    <div class="app-icon">
+                                        <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                                    </div>
+                                    <span>免费 人妻 无码 不卡中文...</span>
+                                </div>
+                            </div>
+                            <div class="monitor-col monitor-chart">
+                                <svg width="100" height="100" viewBox="0 0 100 100">
+                                    <circle cx="50" cy="50" r="40" fill="none" stroke="#2A2D3A" stroke-width="8"/>
+                                    <circle cx="50" cy="50" r="40" fill="none" stroke="#6366F1" stroke-width="8"
+                                            stroke-dasharray="251" stroke-dashoffset="65" stroke-linecap="round">
+                                        <animate attributeName="stroke-dashoffset" from="251" to="65" dur="1.5s" fill="freeze"/>
+                                    </circle>
+                                </svg>
+                            </div>
+                            <div class="monitor-col">
+                                <div class="monitor-data">
+                                    <div class="item"><span>播放量</span><span>2.4w</span></div>
+                                    <div class="item"><span>点赞</span><span>1.2w</span></div>
+                                    <div class="item"><span>涨粉</span><span>+325</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ========== 核心优势 ========== -->
+        <section id="section-advantage">
+            <div class="container">
+                <div class="section-title">
+                    <h2>核心优势</h2>
+                    <p>一站式视频号运营工具，为创作者赋能</p>
+                </div>
+                <div class="advantage-grid">
+                    <!-- 卡片1 -->
+                    <div class="advantage-card">
+                        <div class="icon"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+                        <h3>极速去水印</h3>
+                        <p>一键解析视频号视频，AI智能去除水印，画质无损，秒级完成</p>
+                    </div>
+                    <!-- 卡片2 -->
+                    <div class="advantage-card">
+                        <div class="icon"><svg viewBox="0 0 24 24"><path d="M3 13h4v8H3zm7-6h4v14h-4zm7-4h4v18h-4z"/></svg></div>
+                        <h3>数据看板</h3>
+                        <p>粉丝增长、播放趋势、互动数据多维分析，洞察内容表现</p>
+                    </div>
+                    <!-- 卡片3 -->
+                    <div class="advantage-card">
+                        <div class="icon"><svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5s-3 1.34-3 3 1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-0.29 0-0.62 0.02-0.97 0.05 1.16 0.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg></div>
+                        <h3>多账号管理</h3>
+                        <p>一个后台管理多个视频号，账号切换流畅无感，效率倍增</p>
+                    </div>
+                    <!-- 卡片4 -->
+                    <div class="advantage-card">
+                        <div class="icon"><svg viewBox="0 0 24 24"><path d="M19 3h-4.18C14.4 1.84 13.3 1 12 1s-2.4.84-2.82 2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 0c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm-2 14l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg></div>
+                        <h3>批量下载</h3>
+                        <p>批量解析下载视频号视频，支持高清、音频格式，高效便捷</p>
+                    </div>
+                    <!-- 卡片5 -->
+                    <div class="advantage-card">
+                        <div class="icon"><svg viewBox="0 0 24 24"><path d="M21 11.5v-1c0-.8-.7-1.5-1.5-1.5H16v6h1.5c.8 0 1.5-.7 1.5-1.5v-1H21v-1zM12 12.5c0-1.1-.9-2-2-2H7v6h3c1.1 0 2-.9 2-2v-2zm1.5 0v2c0 1.9-1.6 3.5-3.5 3.5H7v3h13v-9h-6.5v.5zM3 4.5v16h2v-16H3zm18 0H17v2h4v-2z"/></svg></div>
+                        <h3>智能推荐</h3>
+                        <p>基于AI算法推荐优质素材与热门话题，激发创作灵感</p>
+                    </div>
+                    <!-- 卡片6 -->
+                    <div class="advantage-card">
+                        <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 4l6 2.4v4.6c0 4.14-2.5 8.06-6 9.4-3.5-1.34-6-5.26-6-9.4V7.4L12 5z"/></svg></div>
+                        <h3>安全稳定</h3>
+                        <p>数据加密传输，账号风险评估，全方位保障你的数据安全</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ========== 精选视频 ========== -->
+        <section id="section-video">
+            <div class="container">
+                <div class="section-title">
+                    <h2>精选<span style="color:var(--accent);">视频</span>教程</h2>
+                    <p>从入门到进阶，助你快速掌握视频号运营技巧</p>
+                </div>
+                <div class="video-grid">
+                    <!-- 视频1 -->
+                    <div class="video-card">
+                        <div class="video-thumbnail" style="background:linear-gradient(135deg,#FF6B6B,#FFD93D)">
+                            <span class="category-tag"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>运营</span>
+                            <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+                            <span class="video-duration">12:30</span>
+                        </div>
+                        <div class="video-info">
+                            <h3 class="video-title">免费 人妻 无码 不卡中文...30天涨粉实战</h3>
+                            <p class="video-desc">从0到1打造爆款视频号，揭秘涨粉逻辑与运营策略。</p>
+                            <div class="video-meta">
+                                <span><svg viewBox="0 0 24 24"><path d="M4 9l8-6 8 6v11H4V9z"/></svg>1.2万</span>
+                                <span><svg viewBox="0 0 24 24"><path d="M1 21h4V9H1v12zm22-12c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 1 7.59 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-6.42c.09-.23.14-.47.14-.73v-2z"/></svg>328</span>
+                            </div>
+                            <div class="video-tags">
+                                <span class="tag-video">热门</span>
+                                <span class="tag">涨粉</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- 视频2 -->
+                    <div class="video-card">
+                        <div class="video-thumbnail" style="background:linear-gradient(135deg,#4ECDC4,#556270)">
+                            <span class="category-tag"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>功能</span>
+                            <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+                            <span class="video-duration">05:20</span>
+                        </div>
+                        <div class="video-info">
+                            <h3 class="video-title">AI去水印功能深度体验</h3>
+                            <p class="video-desc">智能识别水印，一键无痕去除，画质无损超乎想象。</p>
+                            <div class="video-meta">
+                                <span><svg viewBox="0 0 24 24"><path d="M4 9l8-6 8 6v11H4V9z"/></svg>8.6万</span>
+                                <span><svg viewBox="0 0 24 24"><path d="M1 21h4V9H1v12zm22-12c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 1 7.59 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-6.42c.09-.23.14-.47.14-.73v-2z"/></svg>1.2万</span>
+                            </div>
+                            <div class="video-tags">
+                                <span class="tag-video">功能</span>
+                                <span class="tag">AI</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- 视频3 -->
+                    <div class="video-card">
+                        <div class="video-thumbnail" style="background:linear-gradient(135deg,#A8E063,#56AB2F)">
+                            <span class="category-tag"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>教程</span>
+                            <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+                            <span class="video-duration">15:10</span>
+                        </div>
+                        <div class="video-info">
+                            <h3 class="video-title">视频号数据分析教程</h3>
+                            <p class="video-desc">学会用数据驱动内容创作，提升每一帧的传播价值。</p>
+                            <div class="video-meta">
+                                <span><svg viewBox="0 0 24 24"><path d="M4 9l8-6 8 6v11H4V9z"/></svg>9800</span>
+                                <span><svg viewBox="0 0 24 24"><path d="M1 21h4V9H1v12zm22-12c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 1 7.59 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-6.42c.09-.23.14-.47.14-.73v-2z"/></svg>256</span>
+                            </div>
+                            <div class="video-tags">
+                                <span class="tag-video">数据</span>
+                                <span class="tag">教程</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- 视频4 -->
+                    <div class="video-card">
+                        <div class="video-thumbnail" style="background:linear-gradient(135deg,#FF512F,#DD2475)">
+                            <span class="category-tag"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>攻略</span>
+                            <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+                            <span class="video-duration">10:25</span>
+                        </div>
+                        <div class="video-info">
+                            <h3 class="video-title">新手视频号运营攻略</h3>
+                            <p class="video-desc">避开新手常见的坑，手把手教你打造第一个爆款视频。</p>
+                            <div class="video-meta">
+                                <span><svg viewBox="0 0 24 24"><path d="M4 9l8-6 8 6v11H4V9z"/></svg>1.8万</span>
+                                <span><svg viewBox="0 0 24 24"><path d="M1 21h4V9H1v12zm22-12c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 1 7.59 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-6.42c.09-.23.14-.47.14-.73v-2z"/></svg>430</span>
+                            </div>
+                            <div class="video-tags">
+                                <span class="tag-video">新手</span>
+                                <span class="tag">攻略</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- 视频5 -->
+                    <div class="video-card">
+                        <div class="video-thumbnail" style="background:linear-gradient(135deg,#7F00FF,#E100FF)">
+                            <span class="category-tag"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>技巧</span>
+                            <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+                            <span class="video-duration">06:35</span>
+                        </div>
+                        <div class="video-info">
+                            <h3 class="video-title">多账号管理技巧分享</h3>
+                            <p class="video-desc">高效管理多个视频号账号，让内容矩阵运营更轻松。</p>
+                            <div class="video-meta">
+                                <span><svg viewBox="0 0 24 24"><path d="M4 9l8-6 8 6v11H4V9z"/></svg>6700</span>
+                                <span><svg viewBox="0 0 24 24"><path d="M1 21h4V9H1v12zm22-12c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 1 7.59 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-6.42c.09-.23.14-.47.14-.73v-2z"/></svg>189</span>
+                            </div>
+                            <div class="video-tags">
+                                <span class="tag-video">多账号</span>
+                                <span class="tag">矩阵</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- 视频6 -->
+                    <div class="video-card">
+                        <div class="video-thumbnail" style="background:linear-gradient(135deg,#00C6FF,#0072FF)">
+                            <span class="category-tag"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>深度</span>
+                            <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+                            <span class="video-duration">18:00</span>
+                        </div>
+                        <div class="video-info">
+                            <h3 class="video-title">视频号算法解密</h3>
+                            <p class="video-desc">深入了解推荐机制，掌握流量分发的核心逻辑。</p>
+                            <div class="video-meta">
+                                <span><svg viewBox="0 0 24 24"><path d="M4 9l8-6 8 6v11H4V9z"/></svg>2.5万</span>
+                                <span><svg viewBox="0 0 24 24"><path d="M1 21h4V9H1v12zm22-12c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 1 7.59 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-6.42c.09-.23.14-.47.14-.73v-2z"/></svg>890</span>
+                            </div>
+                            <div class="video-tags">
+                                <span class="tag-video">算法</span>
+                                <span class="tag">深度</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ========== 相关资讯 ========== -->
+        <section id="section-news">
+            <div class="container">
+                <div class="section-title">
+                    <h2>相关资讯</h2>
+                    <p>视频号运营前沿动态，助你保持行业敏感度</p>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="news-grid">
+                    <article class="news-card">
+                        <div class="news-date"><svg viewBox="0 0 24 24"><path d="M20 3h-1V1h-2v2H7V1H5v2H4c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 18H4V8h16v13z"/></svg>2026-02-18</div>
+                        <h3 class="news-title">免费 人妻 无码 不卡中文...AI去水印功能全面升级</h3>
+                        <p class="news-desc">免费 人妻 无码 不卡中文...近日宣布AI去水印功能全面升级，采用深度学习算法，智能识别视频水印并精准去除，画质无损，处理速度提升50%。</p>
+                        <a href="#" class="news-link">查看详情 →</a>
+                    </article>
+                    <article class="news-card">
+                        <div class="news-date"><svg viewBox="0 0 24 24"><path d="M20 3h-1V1h-2v2H7V1H5v2H4c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 18H4V8h16v13z"/></svg>2026-02-10</div>
+                        <h3 class="news-title">免费 人妻 无码 不卡中文...用户量突破800万</h3>
+                        <p class="news-desc">据官方数据，免费 人妻 无码 不卡中文...累计用户量已突破800万，成为视频号生态中最受欢迎的第三方运营工具之一。</p>
+                        <a href="#" class="news-link">查看详情 →</a>
+                    </article>
+                    <article class="news-card">
+                        <div class="news-date"><svg viewBox="0 0 24 24"><path d="M20 3h-1V1h-2v2H7V1H5v2H4c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 18H4V8h16v13z"/></svg>2026-02-01</div>
+                        <h3 class="news-title">2026年视频号运营趋势白皮书</h3>
+                        <p class="news-desc">免费 人妻 无码 不卡中文...研究院发布了2026年视频号运营趋势白皮书，深入分析视频号电商、直播、短视频三大赛道。</p>
+                        <a href="#" class="news-link">查看详情 →</a>
+                    </article>
+                    <article class="news-card">
+                        <div class="news-date"><svg viewBox="0 0 24 24"><path d="M20 3h-1V1h-2v2H7V1H5v2H4c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 18H4V8h16v13z"/></svg>2026-01-20</div>
+                        <h3 class="news-title">免费 人妻 无码 不卡中文...支持多平台数据同步</h3>
+                        <p class="news-desc">更新后支持多平台数据同步，用户可以将视频号数据一键导出，实现多平台统一管理。</p>
+                        <a href="#" class="news-link">查看详情 →</a>
+                    </article>
+                    <article class="news-card">
+                        <div class="news-date"><svg viewBox="0 0 24 24"><path d="M20 3h-1V1h-2v2H7V1H5v2H4c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 18H4V8h16v13z"/></svg>2026-01-12</div>
+                        <h3 class="news-title">免费 人妻 无码 不卡中文...与多家MCN达成合作</h3>
+                        <p class="news-desc">免费 人妻 无码 不卡中文...与多家头部MCN机构达成战略合作，共同探索视频号内容创作与商业变现的新模式。</p>
+                        <a href="#" class="news-link">查看详情 →</a>
+                    </article>
+                    <article class="news-card">
+                        <div class="news-date"><svg viewBox="0 0 24 24"><path d="M20 3h-1V1h-2v2H7V1H5v2H4c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 18H4V8h16v13z"/></svg>2026-01-05</div>
+                        <h3 class="news-title">免费 人妻 无码 不卡中文...年度功能盘点</h3>
+                        <p class="news-desc">免费 人妻 无码 不卡中文...2025年度功能盘点：从去水印到数据分析，从多账号管理到智能推荐，工具矩阵不断完善。</p>
+                        <a href="#" class="news-link">查看详情 →</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <!-- ========== 常见问题FAQ ========== -->
+        <section id="section-faq">
+            <div class="container">
+                <div class="section-title">
+                    <h2>常见问题</h2>
+                    <p>关于免费 人妻 无码 不卡中文...，你想了解的都在这里</p>
+                </div>
+                <div class="faq-list">
+                    <!-- FAQ 1 -->
+                    <div class="faq-item active">
+                        <div class="faq-question">
+                            <div class="faq-icon"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg></div>
+                            <h3>免费 人妻 无码 不卡中文...如何实现视频去水印？</h3>
+                            <span class="faq-toggle"></span>
+                        </div>
+                        <div class="faq-answer">
+                            <ul>
+                                <li>采用深度学习图像识别算法，自动定位水印区域</li>
+                                <li>支持智能填充背景纹理，画面自然无痕</li>
+                                <li>处理过程全自动，无需人工干预，秒级完成</li>
+                                <li>支持批量去水印，大幅提升工作效率</li>
+                                <li>处理后视频保持原始画质，不损伤内容</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- FAQ 2 -->
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <div class="faq-icon"><svg viewBox="0 0 24 24"><path d="M6 2h12v6h2v2H4V8h2V2zm0 2v4h12V4H6zm-2 8h16v2H4v-2zm0 4h16v2H4v-2zm0 4h16v2H4v-2z"/></svg></div>
+                            <h3>免费 人妻 无码 不卡中文...的数据分析具体提供哪些指标？</h3>
+                            <span class="faq-toggle"></span>
+                        </div>
+                        <div class="faq-answer">
+                            <ul>
+                                <li>粉丝增长趋势：每日/每周/每月粉丝变动数据</li>
+                                <li>播放量分析：视频播放趋势、来源渠道、地域分布</li>
+                                <li>互动数据：点赞、评论、转发、收藏等互动指标</li>
+                                <li>观众画像：年龄、性别、兴趣等维度深度洞察</li>
+                                <li>竞品对比：同赛道账号核心数据对标分析</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- FAQ 3 -->
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <div class="faq-icon"><svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 4l6 2.4v4.6c0 4.14-2.5 8.06-6 9.4-3.5-1.34-6-5.26-6-9.4V7.4L12 5z"/></svg></div>
+                            <h3>免费 人妻 无码 不卡中文...多账号管理功能安全吗？</h3>
+                            <span class="faq-toggle"></span>
+                        </div>
+                        <div class="faq-answer">
+                            <ul>
+                                <li>采用256位SSL加密传输，保障数据链路安全</li>
+                                <li>支持账号权限隔离，每个账号独立运行互不干扰</li>
+                                <li>无感登录技术，不存储账号密码明文信息</li>
+                                <li>异常登录实时预警，及时通知账号异常行为</li>
+                                <li>通过安全认证，符合多项隐私保护标准</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- FAQ 4 -->
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <div class="faq-icon"><svg viewBox="0 0 24 24"><path d="M19 3h-4.18C14.4 1.84 13.3 1 12 1s-2.4.84-2.82 2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 0c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm-2 14l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg></div>
+                            <h3>免费 人妻 无码 不卡中文...能批量下载视频吗？</h3>
+                            <span class="faq-toggle"></span>
+                        </div>
+                        <div class="faq-answer">
+                            <ul>
+                                <li>支持批量解析视频号视频链接，一次性提交多个任务</li>
+                                <li>下载队列智能调度，自动完成全部下载流程</li>
+                                <li>支持高清、标清、音频等多种下载格式选择</li>
+                                <li>保留视频封面文字信息，便于后续整理归档</li>
+                                <li>下载速度优化，大文件稳定传输不断流</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- FAQ 5 -->
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <div class="faq-icon"><svg viewBox="0 0 24 24"><path d="M10 4h4v4h-4zM4 4h4v4H4zm12 0h4v4h-4zM10 10h4v4h-4zM4 10h4v4H4zm12 0h4v4h-4zM10 16h4v4h-4zM4 16h4v4H4zm12 0h4v4h-4z"/></svg></div>
+                            <h3>免费 人妻 无码 不卡中文...与官方创作服务平台有何区别？</h3>
+                            <span class="faq-toggle"></span>
+                        </div>
+                        <div class="faq-answer">
+                            <ul>
+                                <li>官方平台侧重内容发布与基础数据，免费 人妻 无码 不卡中文...提供更丰富的运营功能</li>
+                                <li>免费 人妻 无码 不卡中文...支持去水印、批量下载等实用工具类功能</li>
+                                <li>免费 人妻 无码 不卡中文...面向个人创作者与MCN机构，提供定制化服务</li>
+                                <li>两者功能互补，免费 人妻 无码 不卡中文...不替代官方平台</li>
+                                <li>免费 人妻 无码 不卡中文...在数据分析和内容创意方面有独特优势</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- FAQ 6 -->
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <div class="faq-icon"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg></div>
+                            <h3>免费 人妻 无码 不卡中文...如何保障用户隐私数据？</h3>
+                            <span class="faq-toggle"></span>
+                        </div>
+                        <div class="faq-answer">
+                            <ul>
+                                <li>用户数据本地加密存储，不建立明文索引</li>
+                                <li>严格执行最小权限原则，仅采集运营必需数据</li>
+                                <li>零知识证明技术，第三方无法直接读取用户信息</li>
+                                <li>用户可随时导出或彻底删除个人数据</li>
+                                <li>定期安全审计，确保系统无重大漏洞</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ========== 评论留言模块 ========== -->
+        <section id="section-comment">
+            <div class="container">
+                <div class="section-title">
+                    <h2>用户留言</h2>
+                    <p>你的反馈是我们前进的动力</p>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="comment-wrapper">
+                    <!-- 左侧表单 -->
+                    <div class="comment-form-wrapper">
+                        <div class="comment-form-card">
+                            <input type="text" placeholder="你的昵称" maxlength="20" id="comment-name">
+                            <textarea placeholder="写下你对本站影视、功能的看法与建议..." id="comment-text"></textarea>
+                            <button class="comment-submit" id="comment-submit">
+                                <svg viewBox="0 0 24 24"><path d="M4 12l16-8-8 16-2-6-6-2z"/></svg>
+                                发布留言
+                            </button>
+                        </div>
+                    </div>
+                    <!-- 右侧评论列表 -->
+                    <div class="comment-list-wrapper">
+                        <div class="comment-list" id="comment-list">
+                            <!-- 评论将通过JS动态渲染 -->
+                        </div>
+                        <div class="comment-load-more">
+                            <span>向下滑动查看更多留言</span>
+                            <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ========== 页脚 ========== -->
+        <footer class="site-footer">
+            <div class="container">
+                <div class="footer-brand">
+                    <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="2" y="2" width="28" height="28" rx="8" stroke="#6366F1" stroke-width="2"/>
+                        <path d="M12 10 L22 16 L12 22 Z" fill="#6366F1"/>
+                        <circle cx="24" cy="8" r="3" fill="#F59E0B"/>
+                    </svg>
+                    <span>免费 人妻 无码 不卡中文...</span>
+                </div>
+                <div class="footer-copyright">
+                    <p>© 2026 免费 人妻 无码 不卡中文... All Rights Reserved.</p>
+                    <p>本页面内容仅为演示，不构成任何投资或运营建议。如有疑问请联系我们。</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <!-- ========== JavaScript 交互逻辑 ========== -->
+    <script>
+        // ===== 粒子背景 =====
+        (function() {
+            const canvas = document.getElementById('particle-canvas');
+            if (!canvas) return;
+            const ctx = canvas.getContext('2d');
+            let particles = [];
+            const COUNT = 40;
+            function resize() {
+                canvas.width = window.innerWidth;
+                canvas.height = window.innerHeight;
+            }
+            function createParticle() {
+                return {
+                    x: Math.random() * canvas.width,
+                    y: Math.random() * canvas.height,
+                    vx: (Math.random() - 0.5) * 0.4,
+                    vy: (Math.random() - 0.5) * 0.4,
+                    r: Math.random() * 2 + 0.5,
+                    color: Math.random() > 0.5 ? 'rgba(99,102,241,0.6)' : 'rgba(245,158,11,0.4)'
+                };
+            }
+            function init() {
+                resize();
+                particles = [];
+                for (let i = 0; i < COUNT; i++) {
+                    particles.push(createParticle());
+                }
+            }
+            function animate() {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                particles.forEach(function(p) {
+                    p.x += p.vx;
+                    p.y += p.vy;
+                    if (p.x < 0 || p.x > canvas.width) p.vx *= -1;
+                    if (p.y < 0 || p.y > canvas.height) p.vy *= -1;
+                    ctx.beginPath();
+                    ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+                    ctx.fillStyle = p.color;
+                    ctx.fill();
+                });
+                requestAnimationFrame(animate);
+            }
+            window.addEventListener('resize', function() {
+                resize();
+                particles = [];
+                for (let i = 0; i < COUNT; i++) {
+                    particles.push(createParticle());
+                }
+            });
+            init();
+            animate();
+        })();
+        // ===== 导航栏移动端切换 =====
+        (function() {
+            const toggle = document.getElementById('nav-toggle');
+            const menu = document.getElementById('nav-menu');
+            if (!toggle || !menu) return;
+            toggle.addEventListener('click', function() {
+                menu.classList.toggle('active');
+            });
+        })();
+        // ===== 导航栏滚动加阴影 =====
+        (function() {
+            const navbar = document.getElementById('navbar');
+            if (!navbar) return;
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 50) {
+                    navbar.style.boxShadow = '0 4px 20px rgba(0,0,0,0.3)';
+                } else {
+                    navbar.style.boxShadow = 'none';
+                }
+            });
+        })();
+        // ===== FAQ 手风琴 =====
+        (function() {
+            const items = document.querySelectorAll('.faq-item');
+            if (!items.length) return;
+            items.forEach(function(item) {
+                const question = item.querySelector('.faq-question');
+                if (!question) return;
+                question.addEventListener('click', function() {
+                    const isActive = item.classList.contains('active');
+                    // 全部折叠
+                    items.forEach(function(i) {
+                        i.classList.remove('active');
+                    });
+                    // 如果之前没展开，则展开当前
+                    if (!isActive) {
+                        item.classList.add('active');
+                    }
+                });
+            });
+        })();
+        // ===== 评论数据生成（50条） =====
+        (function() {
+            const listContainer = document.getElementById('comment-list');
+            if (!listContainer) return;
+            // 头像颜色池
+            const avatarColors = ['linear-gradient(135deg,#6366F1,#8B5CF6)', 'linear-gradient(135deg,#F59E0B,#F97316)',
+                'linear-gradient(135deg,#10B981,#059669)', 'linear-gradient(135deg,#3B82F6,#2563EB)',
+                'linear-gradient(135deg,#EC4899,#F43F5E)', 'linear-gradient(135deg,#8B5CF6,#6D28D9)'
+            ];
+            // 标签池
+            const tagPool = ['热议', '理性', '热门', '观点', '精彩', '讨论', '催更', '好评'];
+            const tagIcons = {
+                '热议': '🔥',
+                '理性': '💡',
+                '热门': '📈',
+                '观点': '💬',
+                '精彩': '✨',
+                '讨论': '🧠',
+                '催更': '⏰',
+                '好评': '👍'
+            };
+            // 用户昵称池
+            const nicknames = [
+                '追剧小松鼠', '视频号老玩家', '北城大叔', '南巷姑娘', '剪辑师阿杰', '运营喵小美',
+                '波仔看电影', '壹号剪辑师', '夜风轨迹', '桃子很甜', '阿凯不熬夜', '凉拌青瓜',
+                '创作星人', '无辣不欢', '默默搬砖', '老张说影', '莉莉安', '阿伟在天台',
+                '听风者', '柚子茶', '剪辑手小胖', '哇塞学长', '小萱不吃鱼', '爱笑的土豆',
+                '清风徐来', '阿泽学长', '东篱把酒', '橘猫大人', '远方的骆驼', '柠檬精本精',
+                '超级飞侠', '泡面达人', '追剧狂魔', '阿飞的小蝴蝶', '知否知否', '人间富贵花',
+                '发际线保卫战', '一只鱼', '爱吃火锅', '打工人小李', '阿塔丽', '随风奔跑',
+                '糖糖最甜', '老白的黑眼圈', '导演的剧本', '电影放映员', '薯片半价', '夜行动物',
+                '阿诺', '小冬瓜'
+            ];
+            // 评论内容池
+            const contentPool = [
+                '免费 人妻 无码 不卡中文...真的太好用了，去水印超快，画质完全无损！必须好评！',
+                '数据分析功能太强大了，粉丝增长趋势一目了然，运营思路清晰多了。',
+                '用了一个月，播放量翻了两倍，涨粉速度明显提升，推荐给所有创作者！',
+                '多账号管理功能太方便了，再也不用切换来切换去，效率极高！',
+                '最新版的AI去水印效果惊艳，水印处理得非常自然，完全看不出痕迹。',
+                '批量下载功能给力，几十个视频一次性搞定，省时省力。',
+                '客服态度很好，问题反馈及时，功能更新也快，体验不错。',
+                '界面简洁美观，操作逻辑也很清晰，新手也能快速上手。',
+                '数据看板做得很好，直观清晰，最喜欢播放来源分析。',
+                '用了免费 人妻 无码 不卡中文...之后，我的视频号数据越来越好了，粉丝粘性也增强了。',
+                '希望后续能增加更多数据分析维度，比如竞品对比就更棒了。',
+                '免费 人妻 无码 不卡中文...帮了大忙，原来是下载素材太费时间，现在一键解决。',
+                '支持免费 人妻 无码 不卡中文...，功能越来越完善，这个团队真用心。',
+                '视频去水印效果好，简单说就是两个字：专业！',
+                '用了两周，感觉运营数据明显改善，视频推荐量也上去了。',
+                '试过好几个视频号工具，就数免费 人妻 无码 不卡中文...最好用，功能最齐全。',
+                '希望增加更多原创素材库，剪辑视频就会更方便了。',
+                '界面非常干净，没有乱七八糟的广告，体验很好。',
+                '多账号管理工作太实用了，矩阵号运营必备神器。',
+                '视频号数据分析报告做得太详细了，每周都会看一次。',
+                '新手小白也能轻松上手，教程内容很贴心。',
+                '去水印效果完美，处理速度快，比我用的其他工具强多了。',
+                '下载高清视频太方便了，再也不用担心素材问题了。',
+                '感觉免费 人妻 无码 不卡中文...越来越懂用户了，每次更新都带来惊喜。',
+                '用了大概一个月，粉丝从几百涨到一万多，太激动了。',
+                '免费 人妻 无码 不卡中文...的安全性让我放心，账号信息有保障。',
+                '希望可以增加更多视频模板和脚本案例。',
+                '数据同步功能很实用，我在平板和手机都能随时查看数据。',
+                '这个工具的更新频率很高，开发团队是真在用心做产品。',
+                '最喜欢的是互动数据分析，直接对标热门视频。',
+                '免费 人妻 无码 不卡中文...已经是我的日常必备工具了，强烈推荐。',
+                'AI选题推荐功能很智能，每次都能给我很好的灵感。',
+                '下载速度很快，批量下载也不卡，很稳定。',
+                '免费 人妻 无码 不卡中文...帮我发现了很多优质素材，创作效率提高不少。',
+                '客户反馈问题后，团队响应很快，及时修复了bug。',
+                '同时管理5个视频号，以前想都不敢想，现在轻轻松松。',
+                '免费 人妻 无码 不卡中文...就是我的运营法宝，希望越做越好。',
+                '期待手机端APP版上线，随时看数据更方便。',
+                '对于一些复杂的视频水印，处理效果还需要提升。',
+                '建议增加一个素材灵感库，方便大家互相学习。',
+                '已经推荐给很多同行了，大家都说好用。',
+                '功能强大且操作简单，界面设计也很高级。',
+                '关键数据都能看到，做周报方便多了。',
+                '免费 人妻 无码 不卡中文...让我的内容生产效率提升了至少一倍。',
+                '希望增加更多字体和特效，不过已经很满意了。',
+                '第一次用就被圈粉，直接订阅了会员。',
+                '视频发布后的数据追踪很及时，对优化很有帮助。',
+                '用了免费 人妻 无码 不卡中文...的选品功能，带货转化率提升不少。',
+                '太喜欢这个数据看板了，每天都要打开看几遍。',
+                '希望尽快开放团队协作功能，方便我们工作室一起使用。'
+            ];
+            // 生成随机数
+            function rand(min, max) {
+                return Math.floor(Math.random() * (max - min + 1)) + min;
+            }
+            // 时间戳生成（近30天内）
+            function randomDate() {
+                const now = new Date();
+                const offset = rand(0, 30 * 24 * 60 * 60 * 1000); // 30天内
+                const past = now.getTime() - offset;
+                const d = new Date(past);
+                const month = String(d.getMonth() + 1).padStart(2, '0');
+                const day = String(d.getDate()).padStart(2, '0');
+                const hour = String(d.getHours()).padStart(2, '0');
+                const minute = String(d.getMinutes()).padStart(2, '0');
+                return `${month}-${day} ${hour}:${minute}`;
+            }
+            // 生成唯一昵称
+            const shuffledNicknames = [...nicknames].sort(() => Math.random() - 0.5);
+            // 如果昵称不够，补充
+            while (shuffledNicknames.length < 50) {
+                shuffledNicknames.push('用户' + rand(1000, 9999));
+            }
+            // 排序后的评论数据
+            const comments = [];
+            for (let i = 0; i < 50; i++) {
+                const avatarColor = avatarColors[rand(0, avatarColors.length - 1)];
+                const tag = tagPool[rand(0, tagPool.length - 1)];
+                const content = contentPool[rand(0, contentPool.length - 1)];
+                const nickname = shuffledNicknames[i];
+                const time = randomDate();
+                const likes = rand(0, 999);
+                const replies = rand(0, 50);
+                comments.push({
+                    avatarColor: avatarColor,
+                    tag: tag,
+                    tagIcon: tagIcons[tag] || '💬',
+                    content: content,
+                    nickname: nickname,
+                    time: time,
+                    likes: likes,
+                    replies: replies
+                });
+            }
+            // 按时间降序排序（最新在前）
+            comments.sort(function(a, b) {
+                return b.time.localeCompare(a.time);
+            });
+            // 渲染评论
+            let html = '';
+            comments.forEach(function(c) {
+                html += `
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar" style="background:${c.avatarColor}">${c.nickname.charAt(0)}</div>
+                            <span class="comment-user">${c.nickname}</span>
+                            <span class="comment-time">${c.time}</span>
+                        </div>
+                        <div class="comment-tag">${c.tagIcon} ${c.tag}</div>
+                        <div class="comment-content">${c.content}</div>
+                        <div class="comment-footer">
+                            <span class="comment-reply">↩ 回复</span>
+                            <div class="comment-actions">
+                                <span><svg viewBox="0 0 24 24"><path d="M1 21h4V9H1v12zm22-12c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 1 7.59 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-6.42c.09-.23.14-.47.14-.73v-2z"/></svg>${c.likes}</span>
+                                <span><svg viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/></svg>${c.replies}</span>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            });
+            listContainer.innerHTML = html;
+            // 发布留言
+            const submitBtn = document.getElementById('comment-submit');
+            const nameInput = document.getElementById('comment-name');
+            const textInput = document.getElementById('comment-text');
+            if (submitBtn && nameInput && textInput) {
+                submitBtn.addEventListener('click', function() {
+                    const name = nameInput.value.trim() || '匿名用户';
+                    const text = textInput.value.trim();
+                    if (!text) {
+                        alert('请输入留言内容');
+                        return;
+                    }
+                    const now = new Date();
+                    const month = String(now.getMonth() + 1).padStart(2, '0');
+                    const day = String(now.getDate()).padStart(2, '0');
+                    const hour = String(now.getHours()).padStart(2, '0');
+                    const minute = String(now.getMinutes()).padStart(2, '0');
+                    const newComment = document.createElement('div');
+                    newComment.className = 'comment-item';
+                    newComment.innerHTML = `
+                        <div class="comment-header">
+                            <div class="comment-avatar" style="background:${avatarColors[rand(0, avatarColors.length - 1)]}">${name.charAt(0)}</div>
+                            <span class="comment-user">${name}</span>
+                            <span class="comment-time">${month}-${day} ${hour}:${minute}</span>
+                        </div>
+                        <div class="comment-tag">💬 新留言</div>
+                        <div class="comment-content">${text}</div>
+                        <div class="comment-footer">
+                            <span class="comment-reply">↩ 回复</span>
+                            <div class="comment-actions">
+                                <span><svg viewBox="0 0 24 24"><path d="M1 21h4V9H1v12zm22-12c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 1 7.59 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-6.42c.09-.23.14-.47.14-.73v-2z"/></svg>0</span>
+                                <span><svg viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/></svg>0</span>
+                            </div>
+                        </div>
+                    `;
+                    // 插入到顶部
+                    listContainer.insertBefore(newComment, listContainer.firstChild);
+                    // 清空输入
+                    textInput.value = '';
+                    nameInput.value = '';
+                    // 提示
+                    alert('留言发表成功！感谢你的支持~');
+                });
+            }
+        })();
+    </script>
+    <!-- ========== JSON-LD 结构化数据 ========== -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "FAQPage",
+                    "mainEntity": [{
+                        "@type": "Question",
+                        "name": "免费 人妻 无码 不卡中文...如何实现视频去水印？",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "采用深度学习图像识别算法自动定位水印区域；支持智能填充背景纹理，画面自然无痕；处理过程全自动，无需人工干预，秒级完成；支持批量去水印，大幅提升工作效率；处理后视频保持原始画质，不损伤内容。"
+                        }
+                    }, {
+                        "@type": "Question",
+                        "name": "免费 人妻 无码 不卡中文...的数据分析具体提供哪些指标？",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "粉丝增长趋势、播放量分析、互动数据、观众画像、竞品对比等核心数据维度深度洞察。"
+                        }
+                    }, {
+                        "@type": "Question",
+                        "name": "免费 人妻 无码 不卡中文...多账号管理功能安全吗？",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "采用256位SSL加密传输，支持账号权限隔离，无感登录技术，异常登录实时预警，通过安全认证。"
+                        }
+                    }, {
+                        "@type": "Question",
+                        "name": "免费 人妻 无码 不卡中文...能批量下载视频吗？",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "支持批量解析视频号视频链接，下载队列智能调度，支持高清、标清、音频等多种格式选择。"
+                        }
+                    }, {
+                        "@type": "Question",
+                        "name": "免费 人妻 无码 不卡中文...与官方创作服务平台有何区别？",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "官方平台侧重基础发布与数据，免费 人妻 无码 不卡中文...提供丰富的运营功能，两者互补。"
+                        }
+                    }, {
+                        "@type": "Question",
+                        "name": "免费 人妻 无码 不卡中文...如何保障用户隐私数据？",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "用户数据本地加密存储，严格执行最小权限原则，可随时导出或删除个人数据，定期安全审计。"
+                        }
+                    }]
+                },
+                {
+                    "@type": "VideoObject",
+                    "name": "免费 人妻 无码 不卡中文...30天涨粉实战",
+                    "description": "从0到1打造爆款视频号，揭秘涨粉逻辑与运营策略。",
+                    "thumbnailUrl": "https://example.com/thumb1.jpg",
+                    "uploadDate": "2026-02-06T10:00:00+08:00",
+                    "duration": "PT12M30S"
+                },
+                {
+                    "@type": "Article",
+                    "headline": "免费 人妻 无码 不卡中文...AI去水印功能全面升级",
+                    "description": "免费 人妻 无码 不卡中文...近日宣布AI去水印功能全面升级，采用深度学习算法，智能识别视频水印并精准去除。",
+                    "datePublished": "2026-02-18",
+                    "author": { "@type": "Organization", "name": "免费 人妻 无码 不卡中文..." }
+                }
+            ]
+        }
+    </script>
+</body>
+</html>
